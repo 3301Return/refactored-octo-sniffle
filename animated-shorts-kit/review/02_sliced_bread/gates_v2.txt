@@ -1,0 +1,8 @@
+warn   EDGE bench1            x 13  f450-474  goldman face cut by the frame edge
+warn   EDGE kitchen1          x 62  f936-1000  paperboy face cut by the frame edge
+warn   EDGE repeal0           x 26  f1178-1228  grandma face cut by the frame edge
+warn   EDGE stern1            x  1  f1160-1160  baker face cut by the frame edge
+warn   EDGE why1              x  7  f838-850  banker face cut by the frame edge
+warn   SIZE bench1            x 13  f450-474  subject box only 0%x21% of frame
+
+GATES: PASS  hard=0  waived=0  warnings=122
